@@ -1,0 +1,16 @@
+{
+  "events": 20000,
+  "duplicates_injected": 1000,
+  "violations_injected": 200,
+  "stats": {
+    "received": 21200,
+    "accepted": 20000,
+    "duplicates": 1000,
+    "late": 0,
+    "contract_violations": 200
+  },
+  "dlq": 200,
+  "seconds": 1.4,
+  "events_per_second": 15140,
+  "replay_equivalent": true
+}
