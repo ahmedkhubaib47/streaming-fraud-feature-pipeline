@@ -44,3 +44,7 @@ Single-node SQLite sink: no partitioning, compaction, or exactly-once across ext
 
 ## Citation
 See `CITATION.cff`.
+
+## License
+
+Code: MIT — see `LICENSE`.
